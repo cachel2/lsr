@@ -8,7 +8,7 @@ Mostly to see where the time actually goes.
 
 ## Benchmark
 
-50,000 files, macOS, `hyperfine --warmup 3`:
+50,000 files, macOS with M4, `hyperfine --warmup 3`:
 
 | | mean | user | sys |
 |---|---|---|---|
